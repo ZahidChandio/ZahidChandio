@@ -14,6 +14,8 @@ I take AI-built prototypes (Lovable, Bolt, v0, Cursor, Claude) and SaaS MVPs to 
 - **Checkout, delivery zones and tipping** for an online ordering platform
 - **OptiKPI**, a KPI dashboard (Next.js, Tailwind CSS, ApexCharts, MongoDB)
 
+**Open source**: multiple chart fixes in ApexCharts v5.4.0
+
 ## Stack
 Next.js · React · TypeScript · Tailwind CSS · Supabase / PostgreSQL · Stripe · Node.js · NestJS · .NET · Django · MongoDB · Vercel · AWS · Azure · Claude Code · Cursor
 

@@ -2,10 +2,16 @@
 
 I take AI-built prototypes (Lovable, Bolt, v0, Cursor, Claude) and SaaS MVPs to production: secure Supabase auth and row-level security, user roles, Stripe payments, real API integrations, and clean code your team can maintain.
 
-**Top Rated Plus on Upwork · 100% Job Success · 40+ jobs delivered** · Karachi, Pakistan (UTC+5), working with clients in the US, Europe and Australia
+**Top Rated Plus on Upwork · 100% Job Success · 47 jobs delivered** · Karachi, Pakistan (UTC+5), working with clients in the US, Europe and Australia
+
+## What I do
+- [Prototype to production](https://www.zahidchandio.com/services/prototype-to-production/): harden apps built with Lovable, Bolt, v0, Replit or Cursor
+- [Auth, security and roles](https://www.zahidchandio.com/services/auth-security-roles/): Supabase auth, row-level security, RBAC and 2FA
+- [Payments and billing](https://www.zahidchandio.com/services/payments-billing-stripe/): Stripe checkout, subscriptions and webhooks
+- [SaaS and multi-tenant apps](https://www.zahidchandio.com/services/saas-multi-tenant-apps/) · [API and CRM integrations](https://www.zahidchandio.com/services/api-crm-integrations/) · [Portals and internal tools](https://www.zahidchandio.com/services/portals-internal-tools/)
 
 ## Recent work
-*Client projects. I am happy to walk you through any of them.*
+*Client projects. Case studies at [zahidchandio.com/work](https://www.zahidchandio.com/work/), and I am happy to walk you through any of them.*
 
 - **EHR system for a medical practice**, taken from a Bolt.new start to a working app
 - **Multi-tenant patient scheduling SaaS** with the NexHealth API (React, NestJS)
@@ -15,6 +21,9 @@ I take AI-built prototypes (Lovable, Bolt, v0, Cursor, Claude) and SaaS MVPs to 
 - **OptiKPI**, a multi-brand marketing automation SaaS: workflow builder, audience segmentation, email/SMS/WhatsApp campaigns (Next.js, TypeScript, Node.js, MongoDB, BigQuery)
 
 **Open source**: multiple chart fixes in ApexCharts v5.4.0
+
+## Writing
+Practical guides at [zahidchandio.com/articles](https://www.zahidchandio.com/articles/): launch checklists for AI-built apps, Supabase RLS and Stripe webhooks.
 
 ## Stack
 Next.js · React · TypeScript · Tailwind CSS · Supabase / PostgreSQL · Stripe · Node.js · NestJS · .NET · Django · MongoDB · Vercel · AWS · Azure · Claude Code · Cursor

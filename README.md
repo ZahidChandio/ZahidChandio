@@ -31,5 +31,5 @@ Next.js · React · TypeScript · Tailwind CSS · Supabase / PostgreSQL · Strip
 ## Work with me
 - **Website:** https://www.zahidchandio.com
 - **Upwork:** https://www.upwork.com/freelancers/~01db8e44a9898f2c71
-- **LinkedIn:** https://www.linkedin.com/in/zahid-chandio
+- **LinkedIn:** https://www.linkedin.com/in/zahidchandio
 - **Email:** zahid@zahidchandio.com
